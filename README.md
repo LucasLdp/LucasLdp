@@ -26,7 +26,6 @@ Estou em constante aprendizado, acompanhando novas possibilidades na área de te
 <p align="center">
   <a href="https://lucaspgomes.vercel.app/"><img src="assets/buttons/portfolio.svg" width="252" height="56" alt="Abrir o portfólio de Lucas Gomes"></a>
   <a href="https://www.linkedin.com/in/lucaspgomess/"><img src="assets/buttons/linkedin.svg" width="252" height="56" alt="LinkedIn de Lucas Gomes"></a>
-  <a href="https://github.com/LucasLdp"><img src="assets/buttons/github.svg" width="252" height="56" alt="GitHub de Lucas Gomes"></a>
 </p>
 
 <div align="center">
