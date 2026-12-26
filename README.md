@@ -6,7 +6,7 @@
 
 ## Sobre mim
 
-<a href="https://lucaspgomes.vercel.app/"><img align="right" width="40%" src="assets/badge.svg" alt="Crachá com foto de Lucas Gomes, estudante de Ciência da Computação e desenvolvedor Fullstack."></a>
+<a href="https://lucaspgomes.vercel.app/"><img align="right" width="30%" src="assets/badge.svg" alt="Crachá com foto de Lucas Gomes, estudante de Ciência da Computação e desenvolvedor Fullstack."></a>
 
 Sou estudante de **Ciência da Computação** e técnico em **Desenvolvimento de Sistemas**, com interesse em desenvolvimento de software e tecnologia.
 
