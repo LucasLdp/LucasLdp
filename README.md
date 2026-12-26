@@ -1,28 +1,36 @@
-# Opa, eu sou o Lucas 😀
+<div align="center">
+  <a href="https://lucaspgomes.vercel.app/">
+    <img src="assets/hero.svg" width="100%" alt="Lucas Gomes — Desenvolvedor Fullstack.">
+  </a>
+</div>
 
-Técnico em Desenvolvimento de Sistemas e acadêmico em Ciências da Computação, acredito que a programação tem o poder de transformar ideias que podem impactar positivamente a vida das pessoas. Estou constantemente aprimorando minhas habilidades técnicas, com o foco em me tornar um profissional completo.
+## Sobre mim
 
----
+<a href="https://lucaspgomes.vercel.app/"><img align="right" width="40%" src="assets/badge.svg" alt="Crachá com foto de Lucas Gomes, estudante de Ciência da Computação e desenvolvedor Fullstack."></a>
 
-## 🚀 Habilidades e Tecnologias
+Sou estudante de **Ciência da Computação** e técnico em **Desenvolvimento de Sistemas**, com interesse em desenvolvimento de software e tecnologia.
 
-Tenho experiência com:
+Sou desenvolvedor, gosto de aprender coisas novas, explorar diferentes áreas da computação e aprimorar minhas habilidades constantemente. Tenho interesse em entender como as soluções são desenvolvidas, desde a concepção de uma ideia até sua implementação, sempre buscando evoluir meus conhecimentos e minha capacidade de resolver problemas.
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,react,nextjs,typescript,tailwind,docker,git,vue,nodejs,mysql,postgres,adonis,nest,express,adonis,python,django)](https://skillicons.dev)
+Estou em constante aprendizado, acompanhando novas possibilidades na área de tecnologia e buscando ampliar minha visão sobre desenvolvimento, engenharia de software e computação.
+<br clear="right">
 
----
-
-## 📬 Contato
-
-Estou sempre aberto a novas oportunidades e colaborações.
-
-- [![Instagram](https://img.shields.io/badge/Instagram-%40lucaspgomes-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/lucaspgomes_)
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Lucas_Paulo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-paulo-1772b729a/)
-
----
+## Tecnologias
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LucasLdp&show_icons=true&count_private=true&hide=prs&theme=dark" alt="GitHub Stats" width="450"/>
+  <img src="assets/stack.svg" width="100%" alt="Tecnologias que uso: JavaScript, TypeScript, React, Next.js, Vue, Tailwind CSS, Node.js, NestJS, Express, AdonisJS, PostgreSQL, MySQL, HTML, CSS, Python, Django, Docker e Git.">
+</div>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasLdp&layout=compact&langs_count=10&theme=dark" alt="Top Languages" width="450" height="200" />
+## Contato
+
+<p align="center">
+  <a href="https://lucaspgomes.vercel.app/"><img src="assets/buttons/portfolio.svg" width="252" height="56" alt="Abrir o portfólio de Lucas Gomes"></a>
+  <a href="https://www.linkedin.com/in/lucaspgomess/"><img src="assets/buttons/linkedin.svg" width="252" height="56" alt="LinkedIn de Lucas Gomes"></a>
+  <a href="https://github.com/LucasLdp"><img src="assets/buttons/github.svg" width="252" height="56" alt="GitHub de Lucas Gomes"></a>
+</p>
+
+<div align="center">
+  <a href="https://lucaspgomes.vercel.app/">
+    <img src="assets/ascii-footer.svg" width="100%" alt="Árvore feita de caracteres ASCII, balançando suavemente.">
+  </a>
 </div>
